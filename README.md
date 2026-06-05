@@ -10,7 +10,7 @@ A collection of scripts and tools to support clinical and administrative workflo
 
 Clone this repository and run scripts from the `scripts/` directory.
 
-## Contibuting
+## Contributing
 
 1. Create a branch for your change
 2. Open a pull request with a clear description
